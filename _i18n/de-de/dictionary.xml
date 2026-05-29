@@ -4,7 +4,6 @@
   <block id="8060a341461a61edc489285d4c464062" category="paragraph">Sie können Ihre E-Serie-Systeme jetzt direkt von BlueXP aus entdecken.  Durch die Erkennung von E-Series-Systemen erhalten Sie einen vollständigen Überblick über die Daten in Ihrer gesamten Hybrid-Multicloud.</block>
   <block id="1da5a40083bd16c3443e7eda42875506" category="doc">BlueXP -Zugriffsrolle erforderlich</block>
   <block id="fd3b9b6f969e334605ecb2deacbd84cc" category="inline-link">Erfahren Sie mehr über BlueXP -Zugriffsrollen.</block>
-  <block id="0366ff255ad441b45d52df443a7b3b55" category="paragraph">Sie benötigen jetzt eine der folgenden Zugriffsrollen, um E-Series in BlueXP anzuzeigen, zu entdecken oder zu verwalten: Organisationsadministrator, Ordner- oder Projektadministrator, Speicheradministrator oder Systemintegritätsspezialist. <block ref="0b85dd2db07f757bcca365b0bb453a52" category="inline-link-rx"></block></block>
   <block id="bc2fe31b1e2682a9a79513d792e9c721" category="doc">BlueXP heißt jetzt NetApp Console</block>
   <block id="995c8f79a8e07fbd8d519e45d03d6004" category="paragraph">Die NetApp Console basiert auf der verbesserten und neu strukturierten BlueXP -Grundlage und ermöglicht die zentrale Verwaltung von NetApp -Speicher und NetApp Data Services in On-Premises- und Cloud-Umgebungen auf Unternehmensniveau. Sie liefert Einblicke in Echtzeit, schnellere Arbeitsabläufe und eine vereinfachte Verwaltung mit hoher Sicherheit und Konformität.</block>
   <block id="2ef9d641d45afe99b74ad6f9a9f797ad" category="inline-link-macro">Versionshinweise zur NetApp Console</block>
@@ -39,7 +38,6 @@
   <block id="135b308ed83c53f1516b7c754566d1c4" category="paragraph-title">Bevor Sie beginnen</block>
   <block id="4c6a9048ac276eb9391ebe2abd8e0c0d" category="paragraph">Sie benötigen Folgendes:</block>
   <block id="d4a6e71a69daabc670296b6e5d940bcf" category="inline-link">Wenden Sie sich an den Administrator Ihrer Organisation.</block>
-  <block id="7fff1f9ee7be655fe103cee433bc0db8" category="list-text">Ein bei einem Cloud-Anbieter oder bei Ihnen vor Ort installierter NetApp Console Agent mit Netzwerkkonnektivität zum E-Series-System. Sie müssen über die Rolle des Organisationsadministrators verfügen, um einen Konsolenagenten zu installieren.  Wenn Sie nicht wissen, ob Ihre Organisation über einen Konsolenagenten verfügt oder ob Sie einen erstellen müssen, wenden Sie sich an Ihren Konsolenadministrator.<block ref="0a429c936e168ea5991bcfda83872d22" category="inline-link-rx"></block></block>
   <block id="041fa896c7093cbacc84c8fac7b2628b" category="list-text">Der Domänenname oder die IP-Adresse des Speichersystem-Controllers.</block>
   <block id="0c14e149f5bac18472d9c5989095d19e" category="list-text">Administratoranmeldeinformationen für das E-Series-System.</block>
   <block id="f3a29486bed19a90f2da6d007818b427" category="list-title">Schritte</block>
@@ -162,7 +160,6 @@
   <block id="e7e9f49f4584c68b9d97c578e73b7583" category="list-text">Wählen Sie oben rechts in der Konsole das Hilfesymbol und dann *Support* aus.</block>
   <block id="2974170a8b1b5b4a2ac69aacd4c1c9c3" category="list-text">Suchen Sie auf der Support-Registrierungsseite nach der Seriennummer Ihrer Konto-ID.</block>
   <block id="b50f0a46135bcb7083b1f2f82032fc26" category="inline-image-macro">Ein Screenshot des Hilfemenüs, in dem „Support“ die erste aufgeführte Option ist.</block>
-  <block id="379f9cd57d97013f3f7fdd24f692a0b1" category="paragraph"><block ref="379f9cd57d97013f3f7fdd24f692a0b1" category="inline-image-macro-rx" type="image"></block></block>
   <block id="dd50e314c18933734174c1156dd9237f" category="inline-link">Support-Registrierungssite von NetApp</block>
   <block id="78f94e749b89d69dcbf3baff21ccb958" category="list-text">Navigieren Sie zu<block ref="e1c4be66250fd76d5c52bfe2cb7daee2" category="inline-link-rx"></block> und wählen Sie *Ich bin kein registrierter NetApp -Kunde*.</block>
   <block id="d4f633ef130727b2776fa7f45024ca7d" category="list-text">Füllen Sie die Pflichtfelder (mit roten Sternchen gekennzeichnet) aus.</block>
@@ -185,7 +182,6 @@
   <block id="5bc1315a63455544e7a917a7cc968939" category="paragraph">Diese NSS-Anmeldeinformationen sind mit Ihrer spezifischen Konsolenkonto-ID verknüpft. Benutzer, die zur Konsolenorganisation gehören, können über *Support &gt; NSS-Verwaltung* auf diese Anmeldeinformationen zugreifen.</block>
   <block id="328a2c1e7778e9edaf79d90c51409ac4" category="list-text">Wenn Sie über ein Konto auf Kundenebene verfügen, können Sie ein oder mehrere NSS-Konten hinzufügen.</block>
   <block id="e3cd99e4aa330ae6bdfb3754d83ae962" category="list-text">Wenn Sie über ein Partner- oder Reseller-Konto verfügen, können Sie ein oder mehrere NSS-Konten hinzufügen, diese können jedoch nicht zusammen mit Konten auf Kundenebene hinzugefügt werden.</block>
-  <block id="e8d4092baef6680c6a35d5228ae31de2" category="paragraph"><block ref="e8d4092baef6680c6a35d5228ae31de2" category="inline-image-macro-rx" type="image"></block></block>
   <block id="c0e0b7ff0de9558404e9b77ece42948a" category="list-text">Wählen Sie *NSS-Verwaltung &gt; NSS-Konto hinzufügen*.</block>
   <block id="85b9386ed443776127e099931d73448a" category="list-text">Wenn Sie dazu aufgefordert werden, wählen Sie *Weiter*, um zu einer Microsoft-Anmeldeseite weitergeleitet zu werden.</block>
   <block id="d59e0b46782e48a01966e5c7ccc38d17" category="paragraph">NetApp verwendet Microsoft Entra ID als Identitätsanbieter für Authentifizierungsdienste speziell für Support und Lizenzierung.</block>
@@ -197,8 +193,6 @@
   <block id="a04a3a5322782e8c18d0d64be7e1ccbc" category="paragraph">Dasselbe gilt, wenn Sie bereits über NSS-Konten auf Kundenebene verfügen und versuchen, ein Konto auf Partnerebene hinzuzufügen.</block>
   <block id="1afe8a81cfddc9fa9559e272bb6b9496" category="list-text">Nach erfolgreicher Anmeldung speichert NetApp den NSS-Benutzernamen.</block>
   <block id="1dcb63fd55c4d22e87cb32275b8cc808" category="inline-image-macro">Ein Symbol mit drei horizontalen Punkten</block>
-  <block id="0dfcbbbe02d3e96f8ad78782e8772587" category="paragraph">Dies ist eine vom System generierte ID, die Ihrer E-Mail-Adresse zugeordnet ist. Auf der Seite *NSS-Verwaltung* können Sie Ihre E-Mail-Adresse aus dem<block ref="5151db0ded96d46f40ae09b5e5b167a1" category="inline-image-macro-rx" type="image"></block> Speisekarte.</block>
-  <block id="fc79de85a483938f72fbcb9822ec0ae3" category="list-text">Wenn Sie Ihre Anmeldeinformationen aktualisieren müssen, gibt es auch die Option *Anmeldeinformationen aktualisieren* im<block ref="5151db0ded96d46f40ae09b5e5b167a1" category="inline-image-macro-rx" type="image"></block> Speisekarte.</block>
   <block id="b14d512a3c64fb5df16f6721b0603c63" category="paragraph">Bei Verwendung dieser Option werden Sie aufgefordert, sich erneut anzumelden. Beachten Sie, dass das Token für diese Konten nach 90 Tagen abläuft. Sie werden durch eine entsprechende Benachrichtigung darauf aufmerksam gemacht.</block>
   <block id="48747586cc33252dbf6de35e44c34ea7" category="summary">Nachdem Sie Ihre E-Series-Systeme ermittelt haben, können Sie Details zur Kapazitätsverteilung, zu Volumes und Hosts anzeigen.</block>
   <block id="a6bf4ab8bf30a856550c73d74c1973e1" category="doc">Sehen Sie sich Ihre E-Serie-Systeme an</block>
@@ -232,4 +226,10 @@
   <block id="33871b6190a8d5adbe8b15282054766c" category="sidebar">Was ist neu</block>
   <block id="73aa3abf81dd5e17c789fa2bc7ad6cb9" category="sidebar">Entfernen eines Systems aus der NetApp Console</block>
   <block id="0adc03eac86772ad2c75c8f140be417e" category="sidebar">Wissen und Unterstützung</block>
+  <block id="86f5447f0cf6a643e100103373cfbfc7" category="paragraph">Sie benötigen nun eine der folgenden Zugriffsrollen, um E-Series in BlueXP anzuzeigen, zu erkennen oder zu verwalten: Organisationsadministrator, Ordner- oder Projektadministrator, Speicheradministrator oder Systemintegritätsspezialist.<block ref="67d9923d142bc889309fe2a134319bd9" category="inline-link-rx"></block></block>
+  <block id="3be4ed0450ee9d48b2449c3ececb81a7" category="list-text">Ein NetApp Console Agent, der bei einem Cloud-Anbieter oder in Ihren Räumlichkeiten installiert ist und über eine Netzwerkverbindung zum E-Series-System verfügt. Sie müssen die Administratorrolle der Organisation haben, um einen Console Agent zu installieren. Wenn Sie nicht wissen, ob Ihre Organisation einen Console Agent hat oder ob einer erstellt werden muss, wenden Sie sich an Ihren Console Administrator.<block ref="93464209ed656f62f6d4cbbd14ce92ac" category="inline-link-rx"></block></block>
+  <block id="38fc1b337c0ea26463916fc2913205c1" category="paragraph"><block ref="38fc1b337c0ea26463916fc2913205c1" category="inline-image-macro-rx" type="image"></block></block>
+  <block id="7019a39846e9a2c7f7a80eaba91e4a41" category="paragraph"><block ref="7019a39846e9a2c7f7a80eaba91e4a41" category="inline-image-macro-rx" type="image"></block></block>
+  <block id="1d593c3f7480ada9580d93cd753c3f93" category="paragraph">Dies ist eine systemgenerierte ID, die Ihrer E-Mail-Adresse zugeordnet ist. Auf der Seite *NSS Management* können Sie Ihre E-Mail-Adresse über das <block ref="5444f6f0c3983523c8933a1864b2b390" category="inline-image-macro-rx" type="image"></block> Menü anzeigen.</block>
+  <block id="872eaae7deb6035c20f9bfe6deefd03d" category="list-text">Wenn Sie Ihre Anmelde-Credential-Tokens jemals aktualisieren müssen, gibt es im <block ref="5444f6f0c3983523c8933a1864b2b390" category="inline-image-macro-rx" type="image"></block> Menü auch die Option *Anmeldeinformationen aktualisieren*.</block>
 </blocks>

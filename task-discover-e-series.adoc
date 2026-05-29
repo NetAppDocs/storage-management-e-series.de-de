@@ -22,7 +22,7 @@ Organisationsadministrator, Ordner- oder Projektadministrator, Speicheradministr
 .Bevor Sie beginnen
 Sie benötigen Folgendes:
 
-* Ein bei einem Cloud-Anbieter oder bei Ihnen vor Ort installierter NetApp Console Agent mit Netzwerkkonnektivität zum E-Series-System. Sie müssen über die Rolle des Organisationsadministrators verfügen, um einen Konsolenagenten zu installieren.  Wenn Sie nicht wissen, ob Ihre Organisation über einen Konsolenagenten verfügt oder ob Sie einen erstellen müssen, wenden Sie sich an Ihren Konsolenadministrator. https://review.docs.netapp.com/us-en/bluexp-setup-admin/task-user-settings.html#contact-your-organization-administrator["Wenden Sie sich an den Administrator Ihrer Organisation."^]
+* Ein NetApp Console Agent, der bei einem Cloud-Anbieter oder in Ihren Räumlichkeiten installiert ist und über eine Netzwerkverbindung zum E-Series-System verfügt. Sie müssen die Administratorrolle der Organisation haben, um einen Console Agent zu installieren. Wenn Sie nicht wissen, ob Ihre Organisation einen Console Agent hat oder ob einer erstellt werden muss, wenden Sie sich an Ihren Console Administrator. https://docs.netapp.com/us-en/bluexp-setup-admin/task-user-settings.html#contact-admin["Wenden Sie sich an den Administrator Ihrer Organisation."^]
 * Der Domänenname oder die IP-Adresse des Speichersystem-Controllers.
 * Administratoranmeldeinformationen für das E-Series-System.
 
