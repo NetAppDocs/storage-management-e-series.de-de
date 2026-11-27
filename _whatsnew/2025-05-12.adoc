@@ -4,6 +4,7 @@
 
 
 
+[[bluexp-access-role-needed]]
 === BlueXP -Zugriffsrolle erforderlich
 
 Sie benötigen nun eine der folgenden Zugriffsrollen, um E-Series in BlueXP anzuzeigen, zu erkennen oder zu verwalten: Organisationsadministrator, Ordner- oder Projektadministrator, Speicheradministrator oder Systemintegritätsspezialist. https://docs.netapp.com/us-en/console-setup-admin/reference-iam-predefined-roles.html["Erfahren Sie mehr über BlueXP -Zugriffsrollen."^]
